@@ -31,7 +31,8 @@ A graph-based optimization program that pareses and applies rules to sequences o
 # Example
 #1 * #2 + #3 * #2 -> ( #1 + #3 ) * #2
 #1 * #2 -> 4 
-![](http://example.com/screenshots)
+![Selection_022](https://github.com/user-attachments/assets/e35b6882-4458-44e2-863c-37d51da180e2)
+
 
 # Rule Database 
 `"@0 : #16 = #2$1 == 0 ; #19(long = 1 ; if ( #16 ) { #19(long = 0 ; } else { } #17 = #19(long ; #18 = #15(int = #17 ; if ( #15(int ) { #3(int = #2$1 ; #2$1 = #1$0 % #2$1 ; #1$0 = #3(int ; goto @0 ; } else { } @1 : #9(int = #1$0 ; return #9(int ;"~0:0.0000000000:0.0000144000;`
