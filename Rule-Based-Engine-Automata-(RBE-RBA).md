@@ -29,4 +29,4 @@ Need to know the types of input variables for each rule
 
 
 # Rule Database 
-"@0 : #16 = #2$1 == 0 ; #19(long = 1 ; if ( #16 ) { #19(long = 0 ; } else { } #17 = #19(long ; #18 = #15(int = #17 ; if ( #15(int ) { #3(int = #2$1 ; #2$1 = #1$0 % #2$1 ; #1$0 = #3(int ; goto @0 ; } else { } @1 : #9(int = #1$0 ; return #9(int ;"~0:0.0000000000:0.0000144000;
+`"@0 : #16 = #2$1 == 0 ; #19(long = 1 ; if ( #16 ) { #19(long = 0 ; } else { } #17 = #19(long ; #18 = #15(int = #17 ; if ( #15(int ) { #3(int = #2$1 ; #2$1 = #1$0 % #2$1 ; #1$0 = #3(int ; goto @0 ; } else { } @1 : #9(int = #1$0 ; return #9(int ;"~0:0.0000000000:0.0000144000;`
