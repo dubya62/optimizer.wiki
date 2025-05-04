@@ -1,5 +1,7 @@
 # Overview 
-A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. This is the rule based engine (RBE) but using graph data structure for faster and better optimization. Performs a hill climbing optimization that is either minimize or maximize the algorithm on a given input string using the rule database with runtime metrics as a heuristic. This is will build a large graph data structure from the database to quickly apply replacement to a given string rather than brute forcing the entire database. It will also accept some special regular expression syntax to make implementation of the manual rule easier. 
+A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. This is the rule based engine (RBE) but using graph data structure for faster and better optimization. 
+
+Performs a hill climbing optimization that is either minimize or maximize the algorithm on a given input string using the rule database with runtime metrics as a heuristic. This is will build a large graph data structure from the database to quickly apply replacement to a given string rather than brute forcing the entire database. It will also accept some special regular expression syntax to make implementation of the manual rule easier. 
 
 # Difference 
 1. Construct a graph to represent the entire database 
